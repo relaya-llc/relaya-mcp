@@ -1,0 +1,21 @@
+{
+  "name": "relaya-mcp",
+  "title": "Relaya MCP",
+  "description": "Hosted Streamable HTTP MCP server for WhatsApp, Telegram, MAX, VK, and Email messaging with read-only defaults, opt-in writes, scoped tokens, and a redacted audit journal.",
+  "homepage": "https://relaya.online",
+  "repository": "https://github.com/relaya-llc/relaya-mcp",
+  "license": "MIT",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://api.relaya.online/mcp",
+    "regionalUrls": {
+      "international": "https://api.relaya.online/mcp",
+      "russia": "https://api.relaya.ru/mcp"
+    }
+  },
+  "auth": {
+    "type": "bearer",
+    "header": "Authorization",
+    "prefix": "Bearer "
+  }
+}
